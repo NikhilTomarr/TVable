@@ -1,0 +1,31 @@
+{
+  "providerName": "marvel",
+  "version": 1,
+  "liveEvents": [],
+  "catalog": [
+    {
+      "tmdbId": 99861,
+      "type": "movie",
+      "isSpotlight": false,
+      "customCategory": "Bollywood",
+      "rightsInfo": "Public Domain / Official Embed",
+      "servers": []
+    },
+    { 
+      "tmdbId": 1726,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "Public Domain / Official Embed",
+      "servers": []
+    },
+    {
+      "tmdbId": 1927,
+      "type": "movie",
+      "isSpotlight": false,
+      "customCategory": "Bollywood",
+      "rightsInfo": "Public Domain / Official Embed",
+      "servers": []
+    }
+  ]
+}
