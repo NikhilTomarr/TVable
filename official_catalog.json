@@ -4,6 +4,54 @@
   "liveEvents": [],
   "catalog": [
     {
+      "tmdbId": 328722,
+      "type": "tv",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed (Top Pakistani Dramas) ~ © ARY Digital",
+      "seasons": {
+        "1": {
+          "1": [
+            {
+              "name": "Auto (Up to 4K)",
+              "type": "yt",
+              "videoId": "f8_SIkp3p_s"
+            }
+          ],
+          "2": [
+            {
+              "name": "Auto (Up to 4K)",
+              "type": "yt",
+              "videoId": "VvIKZcAYTfU"
+            }
+          ],
+          "3": [],
+          "4": [],
+          "5": [],
+          "6": [],
+          "7": [],
+          "8": [],
+          "9": [],
+          "10": [],
+          "11": [],
+          "12": [],
+          "13": [],
+          "14": [],
+          "15": [],
+          "16": [],
+          "17": [],
+          "18": [],
+          "19": [],
+          "20": [],
+          "21": [],
+          "22": [],
+          "23": [],
+          "24": [],
+          "25": []
+        }
+      }
+    },
+    {
       "tmdbId": 276855,
       "type": "movie",
       "isSpotlight": true,
@@ -20,7 +68,7 @@
     {
       "tmdbId": 306125,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "Public Domain ~ Copyright Free",
       "servers": [
@@ -34,7 +82,7 @@
     {
       "tmdbId": 627655,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "Public Domain ~ Copyright Free",
       "servers": [
@@ -48,7 +96,7 @@
     {
       "tmdbId": 168159,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "Public Domain ~ Copyright Free",
       "servers": [
@@ -90,7 +138,7 @@
     {
       "tmdbId": 539411,
       "type": "movie",
-      "isSpotlight": false,
+      "isSpotlight": true,
       "customCategory": "Bollywood",
       "rightsInfo": "Public Domain ~ Copyright Free",
       "servers": [
@@ -174,7 +222,7 @@
     {
       "tmdbId": 224231,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "Public Domain ~ Copyright Free",
       "servers": [
