@@ -4,9 +4,275 @@
   "liveEvents": [],
   "catalog": [
     {
-      "tmdbId": 126400,
+      "tmdbId": 376047,
       "type": "movie",
       "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © Star Studios Premiere",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "dWkwwpaTpks"
+        }
+      ]
+    },
+    {
+      "tmdbId": 362045,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © Eros Universe",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "DBxPNmcUIro"
+        }
+      ]
+    },
+    {
+      "tmdbId": 590401,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © Shemaroo Movies",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "eCaSJyochd0"
+        }
+      ]
+    },
+    {
+      "tmdbId": 547654,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © Shemaroo Movies",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "wDie5I6OmI4"
+        }
+      ]
+    },
+    {
+      "tmdbId": 388333,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © Star Studios Premiere",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "PpwPOSVGF_s"
+        }
+      ]
+    },
+    {
+      "tmdbId": 412090,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © Star Studios Premiere",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "9I6y86y-dKs"
+        }
+      ]
+    },
+    {
+      "tmdbId": 1099677,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © Ultra Bollywood",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "aeEwvPqssSk"
+        }
+      ]
+    },
+    {
+      "tmdbId": 1215938,
+      "type": "movie",
+      "isSpotlight": false,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © Shemaroo",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "aNgBpcIlhxs"
+        }
+      ]
+    },
+    {
+      "tmdbId": 618911,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © RKD Studios",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "4Wv0NwPpUJ8"
+        }
+      ]
+    },
+    {
+      "tmdbId": 658075,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © RKD Studios",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "UIP8faeh-oY"
+        }
+      ]
+    },
+    {
+      "tmdbId": 967344,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © RKD Studios",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "2kPcIC3-bPs"
+        }
+      ]
+    },
+    {
+      "tmdbId": 503838,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © RKD Studios",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "lVyudSUWCuc"
+        }
+      ]
+    },
+    {
+      "tmdbId": 955496,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "RKD Studios",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "l7_aakVEbVU"
+        }
+      ]
+    },
+    {
+      "tmdbId": 739146,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © RKD Studios",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "5IuL0p0vn4w"
+        }
+      ]
+    },
+    {
+      "tmdbId": 1142643,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © RKD Studios",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "yNyIBVh-kTo"
+        }
+      ]
+    },
+    {
+      "tmdbId": 790019,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © RKD Studios",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "_lxhcsDTDWs"
+        }
+      ]
+    },
+    {
+      "tmdbId": 1213866,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © RKD Studios",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "t5I2W_By1Gs"
+        }
+      ]
+    },
+    {
+      "tmdbId": 283589,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © Star Studios Premiere",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "nVwC-_vycwU"
+        }
+      ]
+    },
+    {
+      "tmdbId": 235984,
+      "type": "movie",
+      "isSpotlight": true,
+      "customCategory": "Bollywood",
+      "rightsInfo": "YouTube Embed © Eros Universe",
+      "servers": [
+        {
+          "name": "Auto (Up to 4K)",
+          "type": "yt",
+          "videoId": "ugsNHWnxBOU"
+        }
+      ]
+    },
+    {
+      "tmdbId": 126400,
+      "type": "movie",
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © Star Studios Premiere",
       "servers": [
@@ -20,7 +286,7 @@
     {
       "tmdbId": 117691,
       "type": "movie",
-      "isSpotlight": false,
+      "isSpotlight": true,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © Star Studios Premiere",
       "servers": [
@@ -34,7 +300,7 @@
     {
       "tmdbId": 577328,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © NH Studioz",
       "servers": [
@@ -62,7 +328,7 @@
     {
       "tmdbId": 352173,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © Star Studios Premiere",
       "servers": [
@@ -76,7 +342,7 @@
     {
       "tmdbId": 456570,
       "type": "movie",
-      "isSpotlight": false,
+      "isSpotlight": true,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © T-Series",
       "servers": [
@@ -90,7 +356,7 @@
     {
       "tmdbId": 20359,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © BB Ki Vines",
       "servers": [
@@ -118,7 +384,7 @@
     {
       "tmdbId": 21614,
       "type": "movie",
-      "isSpotlight": false,
+      "isSpotlight": true,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © Goldmines Multiplex",
       "servers": [
@@ -146,7 +412,7 @@
     {
       "tmdbId": 534075,
       "type": "movie",
-      "isSpotlight": false,
+      "isSpotlight": true,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © Shemaroo Movies",
       "servers": [
@@ -402,7 +668,7 @@
     {
       "tmdbId": 275204,
       "type": "tv",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © BB Ki Vines",
       "seasons": {
@@ -886,7 +1152,7 @@
     {
       "tmdbId": 71299,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "Public Domain ~ Copyright Free",
       "servers": [
