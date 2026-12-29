@@ -34,7 +34,7 @@
     {
       "tmdbId": 590401,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © Shemaroo Movies",
       "servers": [
@@ -48,7 +48,7 @@
     {
       "tmdbId": 547654,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © Shemaroo Movies",
       "servers": [
@@ -90,7 +90,7 @@
     {
       "tmdbId": 1099677,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © Ultra Bollywood",
       "servers": [
@@ -118,7 +118,7 @@
     {
       "tmdbId": 618911,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © RKD Studios",
       "servers": [
@@ -132,7 +132,7 @@
     {
       "tmdbId": 658075,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © RKD Studios",
       "servers": [
@@ -160,7 +160,7 @@
     {
       "tmdbId": 503838,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © RKD Studios",
       "servers": [
@@ -174,7 +174,7 @@
     {
       "tmdbId": 955496,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "RKD Studios",
       "servers": [
@@ -188,7 +188,7 @@
     {
       "tmdbId": 739146,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © RKD Studios",
       "servers": [
@@ -202,7 +202,7 @@
     {
       "tmdbId": 1142643,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © RKD Studios",
       "servers": [
@@ -216,7 +216,7 @@
     {
       "tmdbId": 790019,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © RKD Studios",
       "servers": [
@@ -230,7 +230,7 @@
     {
       "tmdbId": 1213866,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © RKD Studios",
       "servers": [
@@ -258,7 +258,7 @@
     {
       "tmdbId": 235984,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © Eros Universe",
       "servers": [
@@ -286,7 +286,7 @@
     {
       "tmdbId": 117691,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © Star Studios Premiere",
       "servers": [
@@ -342,7 +342,7 @@
     {
       "tmdbId": 456570,
       "type": "movie",
-      "isSpotlight": true,
+      "isSpotlight": false,
       "customCategory": "Bollywood",
       "rightsInfo": "YouTube Embed © T-Series",
       "servers": [
